@@ -1,0 +1,15 @@
+{
+    "geode": "6.0.0",
+    "version": "1.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "celestegd176.auto-deco",
+    "name": "Auto Decorate",
+    "developer": "CelesteGd176",
+    "description": "Automatically decorates selected blocks in the level editor.",
+    "dependencies": {
+        "geode.node-ids": ">=1.24.0"
+    }
+}
