@@ -1,0 +1,1 @@
+cargo install geode-cli && geode sdk install && geode sdk install-binaries -p android64 && wget -q https://dl.google.com/android/repository/android-ndk-r26d-linux.zip && unzip -q android-ndk-r26d-linux.zip && export ANDROID_NDK_ROOT=$PWD/android-ndk-r26d && geode build -p android64
